@@ -5,7 +5,7 @@
 $ErrorActionPreference = "Continue"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$ProjectDir = "C:\Users\toome\Desktop\SovereignCore"
+$ProjectDir = "C:\Users\toome\OneDrive\Desktop\SovereignCore"
 Set-Location $ProjectDir
 
 foreach ($v in @("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","NUMEXPR_NUM_THREADS")) {
