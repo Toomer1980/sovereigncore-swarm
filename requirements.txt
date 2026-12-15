@@ -1,0 +1,6 @@
+ccxt
+fastapi
+python-dotenv
+requests
+uvicorn
+websockets
