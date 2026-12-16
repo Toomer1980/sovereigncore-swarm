@@ -12,29 +12,28 @@ Part of the **Oracle Systems / SovereignCore** autonomous engineering portfolio 
 
 | Metric | Value |
 | :--- | :--- |
-| **Deduplicated Verified Files** | `15` (`8` Python / `4` PowerShell / `2` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
+| **Deduplicated Verified Files** | `14` (`8` Python / `3` PowerShell / `2` Linux-Bash / `0` Web-GLSL / `0` Android-Termux) |
 | **Core Stack** | Python 3.11+, PowerShell 5.1, Bash/Systemd, SQLite |
 | **Security Posture** | Automated pre-commit secret firewall (`.env`, API keys, tokens, and SQLite databases excluded by design) |
 | **Quality Gate** | 100% Python AST compile-verified + PowerShell AST verified + GitHub Actions CI |
-| **Last Verified Sync** | `2026-12-15 10:57:00 EST` |
+| **Last Verified Sync** | `2026-12-16 03:22:34 EST` |
 
 ## Key Python Modules
 
 - `src/python/auto_repair.py`
-- `src/python/autonomous_learning_swarm - Copy.py`
+- `src/python/autonomous_learning_swarm.py`
 - `src/python/autonomous_supervisor.py`
-- `src/python/cloud_247_swarm_packager - Copy.py`
-- `src/python/cloud_cutover_packager - Copy.py`
+- `src/python/cloud_247_swarm_packager.py`
+- `src/python/cloud_cutover_packager.py`
 - `src/python/harden_b2b_bandit_and_wave7.py`
-- `src/python/self_healing_supervisor - Copy.py`
-- `src/python/swarm_orchestrator - Copy.py`
+- `src/python/self_healing_supervisor.py`
+- `src/python/swarm_orchestrator.py`
 
 ## PowerShell Automation Scripts
 
-- `scripts/powershell/Deploy_Autonomous_Revenue_Swarm - Copy.ps1`
 - `scripts/powershell/Deploy_Autonomous_Revenue_Swarm.ps1`
-- `scripts/powershell/Run_Nov27_Cloud_Cutover - Copy.ps1`
-- `scripts/powershell/sovereign_supervisor - Copy.ps1`
+- `scripts/powershell/Run_Nov27_Cloud_Cutover.ps1`
+- `scripts/powershell/sovereign_supervisor.ps1`
 
 ## Local Quick Start
 
