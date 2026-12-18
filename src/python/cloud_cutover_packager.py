@@ -1,3 +1,4 @@
+_NO_WIN_FLAG = getattr(__import__('subprocess'), 'CREATE_NO_WINDOW', 0)
 import os
 
 PDIR = r"C:\Users\toome\Desktop\SovereignCore"
